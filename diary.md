@@ -50,3 +50,10 @@ Today's Progress:
 - Drafted the initial architecture for the multi-stage signature validation pipeline.
 
 
+## Date: 2026-02-06
+Today's Progress:
+- Defined the REST API request and response schemas using Pydantic.
+
+Note: Spent extra time debugging this implementation today. Will review logs tomorrow morning.
+
+
