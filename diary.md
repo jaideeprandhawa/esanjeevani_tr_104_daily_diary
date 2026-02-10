@@ -62,3 +62,9 @@ Today's Progress:
 - Formulated the Software Requirement Specification (SRS) for the signature validation framework.
 
 
+## Date: 2026-02-10
+Today's Progress:
+- Began collecting positive signature samples from the Offline Handwriting Dataset.
+- Evaluated technical and operational feasibility for the automated validation system.
+
+
