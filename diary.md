@@ -74,3 +74,9 @@ Today's Progress:
 - Formulated the Software Requirement Specification (SRS) for the signature validation framework.
 
 
+## Date: 2026-02-12
+Today's Progress:
+- Evaluated technical and operational feasibility for the automated validation system.
+- Set up the local development environment using Python 3.11, PyTorch, and OpenCV.
+
+
