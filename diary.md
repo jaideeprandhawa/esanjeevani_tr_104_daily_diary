@@ -80,3 +80,9 @@ Today's Progress:
 - Set up the local development environment using Python 3.11, PyTorch, and OpenCV.
 
 
+## Date: 2026-02-13
+Today's Progress:
+- Drafted the initial architecture for the multi-stage signature validation pipeline.
+- Formulated the Software Requirement Specification (SRS) for the signature validation framework.
+
+
