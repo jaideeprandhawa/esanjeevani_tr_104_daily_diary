@@ -86,3 +86,9 @@ Today's Progress:
 - Formulated the Software Requirement Specification (SRS) for the signature validation framework.
 
 
+## Date: 2026-02-16
+Today's Progress:
+- Manually annotated signature bounding boxes using Roboflow and CVAT.
+- Set up the initial YOLOX-S object detection framework.
+
+
