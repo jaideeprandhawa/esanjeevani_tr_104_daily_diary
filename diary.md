@@ -92,3 +92,11 @@ Today's Progress:
 - Set up the initial YOLOX-S object detection framework.
 
 
+## Date: 2026-02-17
+Today's Progress:
+- Manually annotated signature bounding boxes using Roboflow and CVAT.
+- Conducted preliminary feasibility experiments using a baseline dataset of 2,000 images.
+
+Note: Spent extra time debugging this implementation today. Will review logs tomorrow morning.
+
+
