@@ -132,3 +132,9 @@ Today's Progress:
 - Set up the initial YOLOX-S object detection framework.
 
 
+## Date: 2026-02-25
+Today's Progress:
+- Wrote scripts to calculate the resize ratio to preserve image aspect ratios during preprocessing.
+- Implemented the Base64 decoding and corruption check mechanisms.
+
+
