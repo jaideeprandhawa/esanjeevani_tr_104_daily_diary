@@ -138,3 +138,8 @@ Today's Progress:
 - Implemented the Base64 decoding and corruption check mechanisms.
 
 
+## Date: 2026-02-26
+Today's Progress:
+- Manually annotated signature bounding boxes using Roboflow and CVAT.
+
+
