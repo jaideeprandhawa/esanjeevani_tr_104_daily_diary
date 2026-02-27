@@ -143,3 +143,9 @@ Today's Progress:
 - Manually annotated signature bounding boxes using Roboflow and CVAT.
 
 
+## Date: 2026-02-27
+Today's Progress:
+- Preprocessed images by resizing them to 512x512 pixels for the object detection model.
+- Wrote scripts to calculate the resize ratio to preserve image aspect ratios during preprocessing.
+
+
