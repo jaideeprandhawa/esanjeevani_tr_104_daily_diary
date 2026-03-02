@@ -149,3 +149,9 @@ Today's Progress:
 - Wrote scripts to calculate the resize ratio to preserve image aspect ratios during preprocessing.
 
 
+## Date: 2026-03-02
+Today's Progress:
+- Wrote scripts to calculate the resize ratio to preserve image aspect ratios during preprocessing.
+- Analyzed the initial training loss and AP50 performance of the baseline model.
+
+
