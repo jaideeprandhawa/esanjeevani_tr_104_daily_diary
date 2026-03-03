@@ -155,3 +155,8 @@ Today's Progress:
 - Analyzed the initial training loss and AP50 performance of the baseline model.
 
 
+## Date: 2026-03-03
+Today's Progress:
+- Preprocessed images by resizing them to 512x512 pixels for the object detection model.
+
+
