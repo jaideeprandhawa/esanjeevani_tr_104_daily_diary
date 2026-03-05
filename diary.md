@@ -166,3 +166,8 @@ Today's Progress:
 - Set up the initial YOLOX-S object detection framework.
 
 
+## Date: 2026-03-05
+Today's Progress:
+- Analyzed the initial training loss and AP50 performance of the baseline model.
+
+
