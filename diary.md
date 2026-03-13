@@ -199,3 +199,9 @@ Today's Progress:
 - Implemented the Base64 decoding and corruption check mechanisms.
 
 
+## Date: 2026-03-13
+Today's Progress:
+- Manually annotated signature bounding boxes using Roboflow and CVAT.
+- Gathered heterogeneous negative samples from Tobacco800 and Open Images V7 datasets.
+
+
