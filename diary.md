@@ -215,3 +215,8 @@ Today's Progress:
 - Added the CEDAR dataset to further improve signature generalization.
 
 
+## Date: 2026-03-18
+Today's Progress:
+- Developed the brightness validation mechanism to reject overexposed or excessively dark images.
+
+
