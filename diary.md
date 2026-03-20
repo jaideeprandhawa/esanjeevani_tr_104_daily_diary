@@ -225,3 +225,8 @@ Today's Progress:
 - Added the CEDAR dataset to further improve signature generalization.
 
 
+## Date: 2026-03-20
+Today's Progress:
+- Added the CEDAR dataset to further improve signature generalization.
+
+
