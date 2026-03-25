@@ -241,3 +241,9 @@ Today's Progress:
 - Trained the YOLOX-S model on the expanded 18,792 image dataset over 20 epochs.
 
 
+## Date: 2026-03-25
+Today's Progress:
+- Implemented blur detection utilizing the Variance of Laplacian method.
+- Integrated blank image detection by calculating the standard deviation of pixel intensities.
+
+
