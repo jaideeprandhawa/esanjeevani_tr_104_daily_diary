@@ -264,3 +264,8 @@ Today's Progress:
 - Incorporated BHSig-Hindi and BHSig-Bangla datasets for multilingual adaptation.
 
 
+## Date: 2026-03-31
+Today's Progress:
+- Evaluated Mean Average Precision (AP@[0.50:0.95]) across multiple IoU thresholds.
+
+
