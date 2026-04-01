@@ -269,3 +269,9 @@ Today's Progress:
 - Evaluated Mean Average Precision (AP@[0.50:0.95]) across multiple IoU thresholds.
 
 
+## Date: 2026-04-01
+Today's Progress:
+- Implemented blur detection utilizing the Variance of Laplacian method.
+- Added the CEDAR dataset to further improve signature generalization.
+
+
