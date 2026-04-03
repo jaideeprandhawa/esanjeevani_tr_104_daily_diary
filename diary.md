@@ -280,3 +280,8 @@ Today's Progress:
 - Integrated blank image detection by calculating the standard deviation of pixel intensities.
 
 
+## Date: 2026-04-03
+Today's Progress:
+- Incorporated BHSig-Hindi and BHSig-Bangla datasets for multilingual adaptation.
+
+
