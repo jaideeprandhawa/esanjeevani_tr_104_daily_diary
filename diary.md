@@ -285,3 +285,9 @@ Today's Progress:
 - Incorporated BHSig-Hindi and BHSig-Bangla datasets for multilingual adaptation.
 
 
+## Date: 2026-04-06
+Today's Progress:
+- Trained the YOLOX-S model on the expanded 18,792 image dataset over 20 epochs.
+- Added the CEDAR dataset to further improve signature generalization.
+
+
