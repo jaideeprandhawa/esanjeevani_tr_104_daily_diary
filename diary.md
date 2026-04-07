@@ -291,3 +291,9 @@ Today's Progress:
 - Added the CEDAR dataset to further improve signature generalization.
 
 
+## Date: 2026-04-07
+Today's Progress:
+- Evaluated Mean Average Precision (AP@[0.50:0.95]) across multiple IoU thresholds.
+- Integrated blank image detection by calculating the standard deviation of pixel intensities.
+
+
