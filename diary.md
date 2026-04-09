@@ -302,3 +302,9 @@ Today's Progress:
 - Evaluated Mean Average Precision (AP@[0.50:0.95]) across multiple IoU thresholds.
 
 
+## Date: 2026-04-09
+Today's Progress:
+- Incorporated BHSig-Hindi and BHSig-Bangla datasets for multilingual adaptation.
+- Integrated blank image detection by calculating the standard deviation of pixel intensities.
+
+
