@@ -308,3 +308,8 @@ Today's Progress:
 - Integrated blank image detection by calculating the standard deviation of pixel intensities.
 
 
+## Date: 2026-04-10
+Today's Progress:
+- Added the CEDAR dataset to further improve signature generalization.
+
+
