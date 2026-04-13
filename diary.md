@@ -313,3 +313,9 @@ Today's Progress:
 - Added the CEDAR dataset to further improve signature generalization.
 
 
+## Date: 2026-04-13
+Today's Progress:
+- Added the CEDAR dataset to further improve signature generalization.
+- Incorporated BHSig-Hindi and BHSig-Bangla datasets for multilingual adaptation.
+
+
