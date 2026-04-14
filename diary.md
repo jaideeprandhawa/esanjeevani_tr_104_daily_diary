@@ -319,3 +319,9 @@ Today's Progress:
 - Incorporated BHSig-Hindi and BHSig-Bangla datasets for multilingual adaptation.
 
 
+## Date: 2026-04-14
+Today's Progress:
+- Integrated blank image detection by calculating the standard deviation of pixel intensities.
+- Trained the YOLOX-S model on the expanded 18,792 image dataset over 20 epochs.
+
+
