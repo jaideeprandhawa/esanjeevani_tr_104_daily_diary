@@ -325,3 +325,9 @@ Today's Progress:
 - Trained the YOLOX-S model on the expanded 18,792 image dataset over 20 epochs.
 
 
+## Date: 2026-04-15
+Today's Progress:
+- Evaluated Mean Average Precision (AP@[0.50:0.95]) across multiple IoU thresholds.
+- Incorporated BHSig-Hindi and BHSig-Bangla datasets for multilingual adaptation.
+
+
