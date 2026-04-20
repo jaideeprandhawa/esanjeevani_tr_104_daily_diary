@@ -342,3 +342,9 @@ Today's Progress:
 - Developed the post-processing module to filter overlapping bounding boxes using Non-Maximum Suppression.
 
 
+## Date: 2026-04-20
+Today's Progress:
+- Added logic to enforce a minimum signature area ratio of 0.40 against the total image area.
+- Created the /verify-signature API endpoint to process incoming Base64 images.
+
+
