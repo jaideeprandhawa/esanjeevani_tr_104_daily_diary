@@ -364,3 +364,9 @@ Today's Progress:
 - Created the /verify-signature API endpoint to process incoming Base64 images.
 
 
+## Date: 2026-04-24
+Today's Progress:
+- Set up the FastAPI backend to handle real-time inference requests.
+- Developed the post-processing module to filter overlapping bounding boxes using Non-Maximum Suppression.
+
+
