@@ -401,3 +401,11 @@ Today's Progress:
 - Implemented contour-based cluster analysis to identify fragmented or multiple signatures.
 
 
+## Date: 2026-05-05
+Today's Progress:
+- Added logic to enforce a minimum signature area ratio of 0.40 against the total image area.
+- Set up the FastAPI backend to handle real-time inference requests.
+
+Note: Spent extra time debugging this implementation today. Will review logs tomorrow morning.
+
+
