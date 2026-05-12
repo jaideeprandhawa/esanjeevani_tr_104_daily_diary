@@ -433,3 +433,9 @@ Today's Progress:
 - Developed the post-processing module to filter overlapping bounding boxes using Non-Maximum Suppression.
 
 
+## Date: 2026-05-12
+Today's Progress:
+- Set up the FastAPI backend to handle real-time inference requests.
+- Developed the post-processing module to filter overlapping bounding boxes using Non-Maximum Suppression.
+
+
