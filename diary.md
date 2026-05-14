@@ -445,3 +445,9 @@ Today's Progress:
 - Implemented contour-based cluster analysis to identify fragmented or multiple signatures.
 
 
+## Date: 2026-05-14
+Today's Progress:
+- Developed the post-processing module to filter overlapping bounding boxes using Non-Maximum Suppression.
+- Implemented centralized exception handlers to manage malformed payloads and runtime errors.
+
+
