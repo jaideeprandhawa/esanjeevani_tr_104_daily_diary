@@ -486,3 +486,8 @@ Today's Progress:
 - Containerized the FastAPI signature validation service using Docker.
 
 
+## Date: 2026-05-25
+Today's Progress:
+- Tested the API endpoints extensively using Postman and Swagger UI.
+
+
